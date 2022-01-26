@@ -19,7 +19,7 @@ Go to C/C++ -> General -> Additional Include Directories. Add the following path
 
 Go to C/C++ -> Precompiled Headers, and set that to Not Using Precompiled Headers. DE4 does not use them.
 
-Go to Linker -> Input -> Additional Dependencies. Add [glew]\lib\Release\Win32\glew32.lib, [glfw]\lib-vc2019\glfw3.lib, [openal]\libs\Win32\OpenAL32.lib, and opengl32.lib.
+Go to Linker -> Input -> Additional Dependencies. Add [glew]\lib\Release\Win32\glew32s.lib, [glfw]\lib-vc2019\glfw3.lib, [openal]\libs\Win32\OpenAL32.lib, and opengl32.lib.
 
 # Test your build
 
