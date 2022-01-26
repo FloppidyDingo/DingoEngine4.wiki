@@ -1,4 +1,4 @@
-This tutorial assumes you have basic understanding of Visual Studio and C++, although other IDEs will work.
+This tutorial assumes you have basic understanding of Visual Studio and C++, and using Visual Studio 2019 although other IDEs should work.
 
 If you wish to build Dingo Engine 4 from source and modify it, you will need the following components:
 * [GLEW](http://glew.sourceforge.net/) (Download the binaries not the source)
@@ -19,7 +19,9 @@ Go to C/C++ -> General -> Additional Include Directories. Add the following path
 
 Go to C/C++ -> Precompiled Headers, and set that to Not Using Precompiled Headers. DE4 does not use them.
 
-Go to Linker -> Input -> Additional Dependencies. Add [glew]\lib\Release\Win32\glew32s.lib, [glfw]\lib-vc2019\glfw3.lib, [openal]\libs\Win32\OpenAL32.lib, and opengl32.lib.
+Go to Linker -> Input -> Additional Dependencies. Add glew32s.lib, glfw3.lib, OpenAL32.lib, and opengl32.lib.
+
+Go to Linker -> General -> Additional Library Directories. Add [glew]\lib\Release\Win32\, [glfw]\lib-vc2019\, and [openal]\libs\Win32\
 
 # Test your build
 
